@@ -1,0 +1,40 @@
+/* CONFIGURACION */
+:root{
+    --blue--: #1b41e3; 
+    --lightBlue--: #929eff;
+    --darkBlue--: #141c34;
+}
+@font-face {
+    font-family: "Intro";
+    src: url("/assets/font/IntroRust-Base.otf");
+}
+
+/* GENERAL */
+p, h1, li, h2, h3, h4, details, label, input, textarea{
+    color: white;
+}
+.intro{
+    font-family: "Intro", Arial, Helvetica, sans-serif;
+}
+.blue{
+    color: var(--blue--);
+}
+.light-blue{
+    color: var(--lightBlue--)
+}
+.bg-dark-blue{
+    background-color: var(--darkBlue--);
+}
+
+/* Animaciones */
+.move{
+    animation: left-right 10s infinite linear;
+}
+@keyframes left-right {
+    0%{
+        transform: translateX(-50%)
+    }
+    100%{
+        transform: translateX(0%)
+    }   
+}
