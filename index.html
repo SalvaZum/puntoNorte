@@ -230,71 +230,63 @@
 
         <!-- COMO TRABAJAMOS -->
         <section id="procesos" class="mx-8 mt-10 h-fit md:h-screen flex flex-col items-center overflow-hidden">
-            <p class="light-blue mb-8 text-base shadow-[0px_5px_5px_1px_rgba(0, 0, 255, 0.534)] uppercase">— Cómo trabajamos —</p>
+            <p class="light-blue mb-8 text-base shadow-[0px_5px_5px_1px_rgba(0,0,255,0.534)] uppercase">— Cómo trabajamos —</p>
             <h4 id="subtitle-4" class="intro text-3xl md:text-5xl">Tu misión, <span class="light-blue">en 4 etapas</span></h4>
 
-            <div id="flujoDeTrabajo" class="relative max-w-6xl mx-auto mt-20 px-8 w-full flex justify-center items-center">
-                <!-- SVG DESKTOP -->
-                <svg class="hidden md:block absolute top-0 left-0 w-full h-32 pointer-events-none"
-                    viewBox="0 0 1000 150"
-                    preserveAspectRatio="none">
-                    <path
-                        d="M 40 45
-                        C 100 45, 100 120, 180 100
-                        S 270 40, 340 80
-                        S 430 130, 500 60
-                        S 600 20, 680 90
-                        S 800 30, 960 100"
-                        fill="none"
-                        stroke="white"
-                        stroke-width="3"
-                        stroke-dasharray="7 8"
-                    />
-                </svg>
-                <!-- SVG MOBILE -->
-                 <svg class="block md:hidden absolute inset-0 w-full h-200 pointer-events-none"
-                    viewBox="0 0 300 1000"
-                    preserveAspectRatio="none"
-                >
-                    <path
-                        d="M150 20
-                        C150 80 70 100 70 160
-                        C70 220 230 240 230 300
-                        C230 360 70 380 70 440
-                        C70 500 230 520 230 580
-                        C230 640 150 680 150 740"
-                        fill="none"
-                        stroke="white"
-                        stroke-width="3"
-                        stroke-dasharray="7 8"
-                    />
-                </svg>
-            </div>
+            <div id="flujoDeTrabajo" class="max-w-6xl mx-auto mt-20 px-8 w-full">
+                <div class="relative w-full">
+                    <svg class="hidden md:block absolute top-0 left-0 w-full h-[110px] pointer-events-none z-0"
+                        viewBox="0 0 1000 110" preserveAspectRatio="none">
+                        <path
+                            d="M 125 28
+                            C 250 28, 250 68, 375 68
+                            C 500 68, 500 38, 625 38
+                            C 750 38, 750 78, 875 78"
+                            fill="none"
+                            stroke="white"
+                            stroke-width="3"
+                            stroke-dasharray="7 8"
+                            vector-effect="non-scaling-stroke"
+                        />
+                    </svg>
 
-            
-            <div id="flujoDeTrabajo" class="relative flex flex-col md:flex-row items-center md:justify-evenly mt-20 px-8 w-full">
-                <div class="w-1/2 md:w-1/5 flex flex-col justify-center items-center text-center -mt-10  me-40 md:me-0">
-                    <div class="planet2 w-14 h-14 m-5 bg-black border-white border-1 rounded-full shadow-[0_0_20px_#2563eb] text-white text-xl font-bold intro flex justify-center items-center hover:bg-blue-800 hover:scale-110 transition-all">01</div>
-                    <h4 class="planet intro text-xl">Despegue</h4>
-                    <p>Nos reunimos, conocemos tu negocio y definimos objetivos.</p>
-                </div>
+                    <svg class="block md:hidden absolute top-0 left-0 w-full h-[832px] pointer-events-none z-0"
+                        viewBox="0 0 300 832" preserveAspectRatio="none">
+                        <path
+                            d="M 75 28
+                            C 75 132, 225 132, 225 236
+                            C 225 340, 75 340, 75 444
+                            C 75 548, 225 548, 225 652"
+                            fill="none"
+                            stroke="white"
+                            stroke-width="3"
+                            stroke-dasharray="7 8"
+                            vector-effect="non-scaling-stroke"
+                        />
+                    </svg>
 
-                <div class="w-1/2 md:w-1/5 flex flex-col justify-center items-center text-center -mt-15 ms-40 md:ms-0">
-                    <div class="planet2 w-14 h-14 m-5 bg-black border-white border-1 rounded-full shadow-[0_0_20px_#2563eb] text-white text-xl font-bold intro flex justify-center items-center hover:bg-blue-800 hover:scale-110 transition-all">02</div>
-                    <h4 class="planet intro text-xl">Ruta</h4>
-                    <p>Armonos la estrategia, qué hacer, cómo y en qué orden.</p>
-                </div>
-
-                <div class="w-1/2 md:w-1/5 flex flex-col justify-center items-center text-center -mt-40 me-40 md:me-0">
-                    <div class="planet2 w-14 h-14 m-5 bg-black border-white border-1 rounded-full shadow-[0_0_20px_#2563eb] text-white text-xl font-bold intro flex justify-center items-center hover:bg-blue-800 hover:scale-110 transition-all">03</div>
-                    <h4 class="planet intro text-xl">Misión</h4>
-                    <p>Diseñamos, producimos y desarrollamos todo lo necesario.</p>
-                </div>
-
-                <div class="w-1/2 md:w-1/5 flex flex-col justify-center items-center text-center -mt-15 ms-40 md:ms-0">
-                    <div class="planet2 w-14 h-14 m-5 bg-black border-white border-1 rounded-full shadow-[0_0_20px_#2563eb] text-white text-xl font-bold intro flex justify-center items-center hover:bg-blue-800 hover:scale-110 transition-all">04</div>
-                    <h4 class="planet intro text-xl">Órbita</h4>
-                    <p>Medimos resultados, ajustamos y te acompañamos después.</p>
+                    <div class="relative z-10 flex flex-col md:grid md:grid-cols-4">
+                        <div class="w-1/2 h-52 self-start md:w-auto md:h-auto md:self-auto md:mt-[0px] flex flex-col items-center text-center">
+                            <div class="planet2 relative z-10 w-14 h-14 mb-3 bg-black border border-white rounded-full shadow-[0_0_20px_#2563eb] text-white text-xl font-bold intro flex justify-center items-center hover:bg-blue-800 hover:scale-110 transition-all">01</div>
+                            <h4 class="planet intro text-xl">Despegue</h4>
+                            <p class="text-sm md:text-base px-2">Nos reunimos, conocemos tu negocio y definimos objetivos.</p>
+                        </div>
+                        <div class="w-1/2 h-52 self-end md:w-auto md:h-auto md:self-auto md:mt-[40px] flex flex-col items-center text-center">
+                            <div class="planet2 relative z-10 w-14 h-14 mb-3 bg-black border border-white rounded-full shadow-[0_0_20px_#2563eb] text-white text-xl font-bold intro flex justify-center items-center hover:bg-blue-800 hover:scale-110 transition-all">02</div>
+                            <h4 class="planet intro text-xl">Ruta</h4>
+                            <p class="text-sm md:text-base px-2">Armamos la estrategia, qué hacer, cómo y en qué orden.</p>
+                        </div>
+                        <div class="w-1/2 h-52 self-start md:w-auto md:h-auto md:self-auto md:mt-[10px] flex flex-col items-center text-center">
+                            <div class="planet2 relative z-10 w-14 h-14 mb-3 bg-black border border-white rounded-full shadow-[0_0_20px_#2563eb] text-white text-xl font-bold intro flex justify-center items-center hover:bg-blue-800 hover:scale-110 transition-all">03</div>
+                            <h4 class="planet intro text-xl">Misión</h4>
+                            <p class="text-sm md:text-base px-2">Diseñamos, producimos y desarrollamos todo lo necesario.</p>
+                        </div>
+                        <div class="w-1/2 h-52 self-end md:w-auto md:h-auto md:self-auto md:mt-[50px] flex flex-col items-center text-center">
+                            <div class="planet2 relative z-10 w-14 h-14 mb-3 bg-black border border-white rounded-full shadow-[0_0_20px_#2563eb] text-white text-xl font-bold intro flex justify-center items-center hover:bg-blue-800 hover:scale-110 transition-all">04</div>
+                            <h4 class="planet intro text-xl">Órbita</h4>
+                            <p class="text-sm md:text-base px-2">Medimos resultados, ajustamos y te acompañamos después.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
