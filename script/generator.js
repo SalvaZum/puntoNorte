@@ -26,12 +26,8 @@ export function generateSocialMedia(trabajos) {
         }
     })
 
-    if (socialContainer){
-        socialContainer.innerHTML = htmlSocial
-    }
-    if (webContainer){
-        webContainer.innerHTML = htmlWeb
-    }
+    if (socialContainer){socialContainer.innerHTML = htmlSocial}
+    if (webContainer){webContainer.innerHTML = htmlWeb}
 }
 
 export function generateTouchableImages(){
